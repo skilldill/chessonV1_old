@@ -1,0 +1,86 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 24px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(25px);
+    box-shadow: 0px 2px 8px rgba(127, 128, 151, 0.2),
+        0px 2px 20px rgba(127, 128, 151, 0.15);
+    width: 100%;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+.navbarLogo {
+    margin-right: 32px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbarStart {
+    display: flex;
+    align-items: center;
+}
+
+.logoIcon {
+    height: 22px;
+    width: 22px;
+    background-image: url(../../../../../assets/logo-icon.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    border-radius: 4px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.313);
+}
+
+.logoText {
+    height: 24px;
+    width: 106px;
+    background-image: url(../../../../../assets/logo-text.svg);
+    background-repeat: no-repeat;
+    cursor: pointer;
+    background-position-y: center;
+}
+
+.navbarProfile {
+    display: grid;
+    grid-template-columns: 40px 40px 40px 40px;
+    gap: 12px;
+    align-items: center;
+}
+
+.navbarButton {
+    background-color: transparent;
+}
+
+.iconButton {
+    position: relative;
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-sizing: border-box;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.requestIndicator {
+    position: absolute;
+    z-index: 10;
+    top: 0px;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-red-400);
+    border-radius: 10px;
+}
+
+.authControls {
+    display: grid;
+    grid-template-columns: 140px 40px 80px;
+    align-items: center;
+    gap: 12px;
+}

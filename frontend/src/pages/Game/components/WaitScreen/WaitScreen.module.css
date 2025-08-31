@@ -1,0 +1,40 @@
+.watcherInfo {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background-color: var(--color-blue-700);
+    margin: 0;
+    padding: 10px;
+    color: #fff;
+}
+
+.waitPage {
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-grey-10);
+    max-width: 400px;
+    margin: auto;
+}
+
+.refTextLabel {
+    margin: 0;
+    margin-bottom: 5px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.refText {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 40px;
+    width: 350px;
+    overflow-wrap: break-word;
+}

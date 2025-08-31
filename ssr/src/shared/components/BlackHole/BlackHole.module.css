@@ -1,0 +1,40 @@
+.blackHoleContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 739px;
+  background-color: #afe5ff;
+}
+
+.circle {
+}
+
+.hole {
+  height: 500px;
+  width: 500px;
+  border-radius: 644px;
+  background-color: #18191f;
+}
+
+.innerCrown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 650px;
+  width: 650px;
+  border-radius: 650px;
+  background-color: #5e5eeb;
+  backdrop-filter: blur(100px);
+}
+
+.crown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 900px;
+  width: 900px;
+  border-radius: 900px;
+  filter: blur(50px);
+  transform: scaleX(1.8);
+}

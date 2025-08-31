@@ -1,0 +1,39 @@
+.playersTable {
+  margin-bottom: 24px;
+}
+
+.playerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.playerRowName {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 0;
+}
+
+.playerName {
+  font-weight: 600;
+  font-size: 16px !important;
+  line-height: 24px !important;
+  color: var(--color-grey-800);
+}
+
+.playerRowControls {
+  display: flex;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.emptyPlayersInfo {
+  font-weight: 600;
+  font-size: 16px !important;
+  padding: 20px !important;
+  padding-bottom: 10px !important;
+  color: var(--color-grey-300);
+  text-align: center;
+}

@@ -1,0 +1,64 @@
+@keyframes spin {
+  to {
+    transform: rotate(0.5turn);
+  }
+}
+
+@keyframes bg {
+  50% {
+    background: var(--background);
+  }
+}
+
+.default {
+  --value: var(--color-green-200);
+  --background: var(--color-green-100);
+}
+
+.danger {
+  --value: var(--color-red-200);
+  --background: var(--color-red-100);
+}
+
+.pieChart {
+  background: var(--value);
+  background-image: linear-gradient(
+    to right,
+    transparent 50%,
+    var(--background) 0
+  );
+  border-radius: 50%;
+  color: transparent;
+  display: inline-block;
+  line-height: 28px;
+  position: relative;
+  text-align: center;
+  width: 28px;
+  animation-delay: -80s;
+}
+
+.pieChart::before {
+  animation:
+    spin 50s linear infinite,
+    bg 100s step-end infinite;
+  animation-delay: inherit;
+  animation-play-state: paused;
+  background-color: inherit;
+  border-radius: 0 100% 100% 0 / 50%;
+  content: '';
+  height: 100%;
+  left: 50%;
+  position: absolute;
+  transform-origin: left;
+  top: 0;
+  width: 50%;
+}
+
+.pieChart::after {
+  content: ' ';
+  clear: both;
+  display: block;
+  height: 1px;
+  visibility: hidden;
+  width: 100%;
+}

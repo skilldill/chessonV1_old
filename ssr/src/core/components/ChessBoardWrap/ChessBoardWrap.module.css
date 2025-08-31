@@ -1,0 +1,55 @@
+.wrap {
+  background: #ffffff;
+  box-shadow: var(--shadow-1);
+  border-radius: 32px;
+  display: grid;
+  grid-template-rows: 24px 1fr 24px;
+  width: fit-content;
+  user-select: none;
+}
+
+.wrapCenter {
+  display: grid;
+  grid-template-columns: 24px 1fr 24px;
+}
+
+.lettersRow {
+  display: grid;
+  grid-template-columns: 24px repeat(8, 1fr) 24px;
+}
+
+.letter {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-grey-300);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.lettersRow .letter {
+  text-align: center;
+}
+
+.numbersRow {
+  display: grid;
+  grid-template-rows: repeat(8, 1fr);
+}
+
+@media screen and (max-width: 1100px) {
+  .wrap {
+    border-radius: 0px;
+  }
+
+  .wrap,
+  .wrapCenter {
+    display: block;
+    /* width: 100%; */
+  }
+
+  .lettersRow,
+  .numbersRow {
+    display: none;
+  }
+}

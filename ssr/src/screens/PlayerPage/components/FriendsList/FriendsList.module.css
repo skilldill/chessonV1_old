@@ -1,0 +1,48 @@
+.friends {
+  /* position: relative; */
+  background-color: var(--color-grey-50);
+  border-radius: 16px;
+  height: 630px;
+  padding: 0px 8px 8px 8px;
+  overflow: auto;
+}
+
+.friendsCount {
+  background-color: var(--color-grey-50);
+  /* position: sticky;
+    top: 0; */
+  padding: 16px 8px 8px 8px;
+}
+
+.friendsCount p {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--color-grey-800);
+}
+
+.count {
+  display: inline-block;
+  margin-left: 4px;
+  color: var(--color-blue-700);
+}
+
+.item {
+  cursor: pointer;
+  padding: 12px 8px;
+  gap: 4px;
+  align-items: center;
+  border-radius: 16px;
+  transition: all 0.2s;
+}
+
+.item:hover {
+  background: #ffffff;
+  box-shadow: var(--shadow-2);
+}
+
+@media screen and (max-width: 1650px) {
+  .friends {
+    height: 492px;
+  }
+}

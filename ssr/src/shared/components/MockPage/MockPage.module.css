@@ -1,0 +1,21 @@
+.mockPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+}
+
+.description {
+  margin-top: 20px;
+}
+
+.description p {
+  text-align: center;
+  margin: 0;
+}
+
+.poster {
+  max-width: 500px;
+  width: 100%;
+}

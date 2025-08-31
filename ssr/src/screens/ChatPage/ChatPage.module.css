@@ -1,0 +1,23 @@
+.chatPage {
+  height: 100vh;
+  padding: 24px;
+  padding-top: 100px;
+}
+
+.content {
+  height: 100%;
+  max-width: 700px;
+  padding-top: 0;
+  margin: auto;
+}
+
+.buttonOfferGame {
+  width: 30px;
+  height: 30px;
+  border-radius: 30px;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

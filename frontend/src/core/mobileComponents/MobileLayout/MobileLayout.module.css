@@ -1,0 +1,35 @@
+.mobileLayout {
+    position: relative;
+    background-color: var(--color-grey-10);
+}
+
+.header {
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+
+.sideLayout {
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    backdrop-filter: blur(5px);
+    transform: translateX(-100%);
+    transition: all 0.3s;
+}
+
+.sideLayoutOpen {
+    transform: translateX(0%);
+}
+
+.headerContent {
+    background-color: var(--color-grey-10);
+    border-bottom: 1px solid var(--color-grey-100);
+    height: 50px;
+    padding: 3px 0px;
+}

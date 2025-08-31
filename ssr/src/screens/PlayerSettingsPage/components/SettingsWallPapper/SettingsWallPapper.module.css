@@ -1,0 +1,43 @@
+.wallPapper {
+  position: relative;
+  height: 280px;
+  width: 100%;
+  border-radius: 36px;
+  background-color: var(--color-grey-100);
+  background-image: url(../../../../assets/pictures/black-hole.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position-y: -140px;
+  overflow: hidden;
+}
+
+.avatarWrap {
+  width: 124px;
+  height: 124px;
+  border-radius: 124px;
+  background-color: var(--color-grey-10);
+  transform: translate(336px, 218px);
+}
+
+@media screen and (max-width: 1650px) {
+  .wallPapper {
+    height: 256px;
+  }
+
+  .avatarWrap {
+    transform: translate(336px, 194px);
+  }
+}
+
+/* @media screen and (max-width: 1180px) {
+    .wallPapper {
+        background-position-y: -564px;
+    }
+} */
+
+@media screen and (max-width: 1100px) {
+  .wallPapper {
+    height: 100px;
+    border-radius: 14px;
+  }
+}

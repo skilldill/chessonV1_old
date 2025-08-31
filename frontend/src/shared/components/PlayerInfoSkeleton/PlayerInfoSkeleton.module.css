@@ -1,0 +1,4 @@
+.playerInfoSkeleton {
+    display: flex;
+    gap: 12px;
+}

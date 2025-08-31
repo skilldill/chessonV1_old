@@ -1,0 +1,5 @@
+.icon {
+    mask-size: cover;
+    mask-repeat: no-repeat;
+    mask-image: url(~assets/icons/arrow-down.svg);
+}

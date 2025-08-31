@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  ssr:
+    build: ./ssr
+    container_name: chesson_ssr
+    volumes:
+      - ./ssr:/app
+
+    environment:
+      ASSETS_PREFIX: 'https://9c1ff6472da1.hosting.myjino.ru/static/client/'
+    ports:
+      - 3000:3000
+    stdin_open: true
+    tty: true
+

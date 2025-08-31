@@ -1,0 +1,71 @@
+.chatMessage {
+  width: 100%;
+  user-select: none;
+}
+
+.messageRow {
+  margin-top: 4px;
+  display: grid;
+  grid-template-columns: 40px 1fr 0px;
+  gap: 12px;
+}
+
+.right .messageRow,
+.right .messageContent {
+  grid-template-columns: 0px 1fr 40px;
+}
+
+.messageContent {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 40px 1fr 0px;
+  gap: 12px;
+}
+
+.messageSender {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  margin-bottom: 8px;
+  color: var(--color-grey-800);
+}
+
+.messageBody {
+  border-radius: 4px 16px 16px 16px;
+  background-color: white;
+  padding: 11px 16px;
+  color: var(--color-grey-800);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  width: fit-content;
+}
+
+.right .messageBody {
+  border-radius: 16px 4px 16px 16px;
+  background-color: var(--color-blue-700);
+  color: white;
+}
+
+.right .bodyBlock {
+  display: flex;
+  justify-content: end;
+}
+
+.right .messageSender {
+  text-align: end;
+}
+
+.systemMessage {
+  justify-content: center;
+  font-style: italic;
+  background-color: transparent;
+  color: var(--color-grey-400);
+  font-size: var(--font-small);
+  text-align: center;
+}
+
+.gameOfferLink {
+  display: inline-block;
+  margin-left: 4px;
+}

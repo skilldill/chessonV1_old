@@ -1,0 +1,27 @@
+.playerSettingsPage {
+  max-width: 1920px;
+  padding: 0px 24px;
+  margin: auto;
+}
+
+.content {
+  width: 800px;
+  margin: auto;
+  padding-top: 12px;
+}
+
+.fieldsBlock {
+  padding: 24px 80px;
+  background: #ffffff;
+  box-shadow:
+    0px 2px 6px rgba(127, 128, 151, 0.08),
+    0px 2px 15px rgba(127, 128, 151, 0.06);
+  border-radius: 24px;
+}
+
+.saveButtonWrap {
+  text-align: center;
+  width: fit-content;
+  margin: auto;
+  margin-top: 16px;
+}

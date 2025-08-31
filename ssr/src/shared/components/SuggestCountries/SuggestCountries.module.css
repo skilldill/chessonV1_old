@@ -1,0 +1,14 @@
+.suggestCountries {
+  position: relative;
+}
+
+.suggestArrow {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 101;
+}
+
+.arrowReversed {
+  transform: rotate(180deg);
+}

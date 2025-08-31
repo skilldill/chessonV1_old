@@ -1,0 +1,13 @@
+:root {
+    /* Font size */
+    --font-default-small: 16px;
+    --font-default-medium: 18px;
+    --font-default-large: 20px;
+
+    /* Border radius */
+    --border-radius-1: 16px;
+    --border-radius-2: 4px;
+
+    /* Padding */
+    --padding: 10px 15px;
+}

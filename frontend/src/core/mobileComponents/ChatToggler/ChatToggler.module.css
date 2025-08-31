@@ -1,0 +1,18 @@
+.chatToggler {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.indicator {
+    position: absolute;
+    z-index: 10;
+    top: 5px;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    background-color: var(--color-red-400);
+    border-radius: 10px;
+}

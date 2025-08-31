@@ -1,0 +1,9 @@
+.icon {
+  mask-size: cover;
+  mask-repeat: no-repeat;
+  mask-image: url(~assets/icons/add-friend.svg);
+
+  -webkit-mask-size: cover;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-image: url(~assets/icons/add-friend.svg);
+}

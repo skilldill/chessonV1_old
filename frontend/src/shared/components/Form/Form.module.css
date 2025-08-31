@@ -1,0 +1,13 @@
+.Form {
+}
+
+.inline {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.buttonBlock {
+    margin: 8px 0px;
+    padding-bottom: 2px;
+}

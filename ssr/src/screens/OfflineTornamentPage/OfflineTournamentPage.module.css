@@ -1,0 +1,10 @@
+.offlineTournament {
+  max-width: 400px;
+  margin: auto;
+}
+
+.showResultTable {
+  max-width: 2000;
+  display: flex;
+  justify-content: center;
+}

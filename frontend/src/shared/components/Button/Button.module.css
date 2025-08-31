@@ -1,0 +1,96 @@
+@keyframes blinkButtonEffect {
+    0% {
+        background-color: var(--color-blue-900);
+    }
+
+    25% {
+        background-color: var(--color-blue-600);
+    }
+
+    50% {
+        background-color: var(--color-blue-900);
+    }
+
+    75% {
+        background-color: var(--color-blue-600);
+    }
+
+    100% {
+        background-color: var(--color-blue-900);
+    }
+}
+.Button {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    border-radius: 32px;
+    color: #ffffff;
+    background-color: var(--color-blue-700);
+    border: none;
+    height: 50px;
+    padding: 13px 16px;
+    transition: all 0.3s;
+    cursor: pointer;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.Button:active {
+    background-color: var(--color-blue-900);
+}
+
+.secondary {
+    background-color: var(--color-blue-300);
+    color: var(--color-grey-800);
+    border: 1px solid var(--color-blue-500);
+}
+
+.secondary:active {
+    background-color: var(--color-blue-500);
+}
+
+.ghost {
+    background-color: transparent;
+    color: var(--color-blue-700);
+}
+
+.ghost:active {
+    color: var(--color-blue-900);
+    background-color: transparent;
+}
+
+.fluid {
+    width: 100%;
+}
+
+.blink {
+    animation: blinkButtonEffect 5s linear 0s infinite;
+}
+.s {
+    height: 44px;
+    padding: 10px 16px;
+}
+
+/* Confirmation */
+.confirmationText {
+    text-align: center;
+    font-size: var(--font-large);
+}
+
+.confirmationControls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+@media screen and (max-width: 1100px) {
+    .confirmationControls {
+        flex-direction: column-reverse;
+        justify-content: center;
+        gap: 10px;
+    }
+}

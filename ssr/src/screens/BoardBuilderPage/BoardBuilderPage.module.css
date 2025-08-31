@@ -1,0 +1,35 @@
+.boardBuilderPage {
+  /* Твой стиль - твоя жизнь! */
+}
+
+.cursorTarget {
+  cursor: crosshair;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+}
+
+.title {
+  color: var(--color-grey-800);
+  font-size: 24px;
+  text-align: center;
+}
+
+.fenRow {
+  display: grid;
+  grid-template-columns: 1fr 150px;
+  gap: 16px;
+  align-items: center;
+  max-width: 780px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+@media screen and (max-width: 1650px) {
+  .fenRow {
+    grid-template-columns: 1fr 130px;
+    max-width: 624px;
+  }
+}

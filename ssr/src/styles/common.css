@@ -1,0 +1,63 @@
+:global {
+  .scrollbar {
+  }
+
+  .scrollbar::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
+  }
+
+  .scrollbar::-webkit-scrollbar-track {
+  }
+
+  .scrollbar::-webkit-scrollbar-thumb {
+    border-radius: 0px;
+  }
+
+  @keyframes blinkButtonEffect {
+    0% {
+      background-color: var(--color-grey-900);
+    }
+
+    25% {
+      background-color: var(--color-grey-700);
+    }
+
+    50% {
+      background-color: var(--color-grey-900);
+    }
+
+    75% {
+      background-color: var(--color-grey-700);
+    }
+
+    100% {
+      background-color: var(--color-grey-900);
+    }
+  }
+
+  .mobileButtonBlink {
+    animation: blinkButtonEffect 5s linear 0s infinite;
+  }
+
+  .gameSideBlock {
+    height: 100vh;
+    max-height: 1080px;
+    padding: 16px;
+  }
+
+  .roundedBlockWithShadow {
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: var(--drop-shadow-2);
+  }
+
+  .link {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color-blue-700);
+    text-decoration: none;
+    cursor: pointer;
+  }
+}

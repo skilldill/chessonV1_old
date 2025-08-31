@@ -1,0 +1,55 @@
+.gameList {
+    height: calc(100% - 40px);
+    padding: 8px;
+    background-color: var(--color-grey-50);
+    border-radius: 16px;
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+.number {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color-grey-800);
+}
+
+.item {
+    cursor: pointer;
+    padding: 12px 8px;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 24px 1fr 56px;
+    gap: 4px;
+    border-radius: 16px;
+    transition: all 0.2s;
+}
+
+.itemSekelton {
+    grid-template-columns: 24px 1fr;
+}
+
+.item:hover {
+    background: #ffffff;
+    box-shadow: var(--shadow-2);
+}
+
+.gameName {
+    margin: 0;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color-grey-800);
+}
+
+.playerName {
+    margin: 0;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color-grey-500);
+}
+
+.avatars {
+    transform: translateX(-8px);
+}

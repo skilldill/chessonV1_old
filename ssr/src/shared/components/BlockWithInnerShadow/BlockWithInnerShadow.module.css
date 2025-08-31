@@ -1,0 +1,6 @@
+.blockWithInnerShadow {
+  background: var(--color-grey-50);
+  box-shadow: var(--inner-shadow-1);
+  border-radius: 24px;
+  padding: 16px;
+}

@@ -1,0 +1,42 @@
+.tooltipContainer {
+  position: relative;
+}
+
+.tooltipWrap {
+  top: -56px;
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  display: flex;
+  justify-content: center;
+}
+
+.tooltip {
+  position: relative;
+  padding: 8px 12px;
+  background-color: var(--color-grey-800);
+  box-shadow:
+    0px 2px 6px rgba(127, 128, 151, 0.12),
+    0px 2px 15px rgba(127, 128, 151, 0.1);
+  border-radius: 8px;
+  z-index: 200;
+  width: fit-content;
+}
+
+.tooltip > p {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.tooltipArrow {
+  position: absolute;
+  bottom: -7px;
+  left: calc(50% - 7px);
+  width: 14px;
+  height: 14px;
+  background: #2a2b37;
+  transform: rotate(45deg);
+}

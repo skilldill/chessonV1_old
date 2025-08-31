@@ -1,0 +1,983 @@
+{
+  "publicPath": "",
+  "outputPath": "/Users/alexander/Desktop/APPS/chesson.ru/ssr/dist/client",
+  "assetsByChunkName": {
+    "platform": [
+      "platform.d04a1dc5ca3229c4.css",
+      "platform.fdcef6bad99026c5.js"
+    ],
+    "@_routes_@_[nickname]_index": [
+      "@_routes_@_[nickname]_index.1eb99d131e85d02e.chunk.css",
+      "@_routes_@_[nickname]_index.552435177fd88622.chunk.js"
+    ],
+    "@_routes_about_index": [
+      "@_routes_about_index.5791def19215e97f.chunk.css",
+      "@_routes_about_index.a8a389ebce79716b.chunk.js"
+    ],
+    "@_routes_authorization_[formName]_index": [
+      "@_routes_authorization_[formName]_index.6fb9ef4646379ef9.chunk.css",
+      "@_routes_authorization_[formName]_index.0fcc47abc1b8c908.chunk.js"
+    ],
+    "@_routes_board_builder_index": [
+      "@_routes_board_builder_index.9ab8541a7d915ac8.chunk.css",
+      "@_routes_board_builder_index.36b2da37cd64b7c8.chunk.js"
+    ],
+    "@_routes_chat_[withPlayerId]_index": [
+      "@_routes_chat_[withPlayerId]_index.7976cb384cd417ca.chunk.css",
+      "@_routes_chat_[withPlayerId]_index.8c2396baf554cc24.chunk.js"
+    ],
+    "@_routes_game_[gameId]_index": [
+      "@_routes_game_[gameId]_index.5b6c0658972141c0.chunk.css",
+      "@_routes_game_[gameId]_index.6b631b0fad5e8065.chunk.js"
+    ],
+    "@_routes_index": [
+      "@_routes_index.496eb29f0cf93639.chunk.css",
+      "@_routes_index.c7caf8b5016a6fe4.chunk.js"
+    ],
+    "@_routes_news_index": [
+      "@_routes_news_index.5791def19215e97f.chunk.css",
+      "@_routes_news_index.10488f5680e938d5.chunk.js"
+    ],
+    "@_routes_offline_tournament_index": [
+      "@_routes_offline_tournament_index.f64441fc9daf2d05.chunk.css",
+      "@_routes_offline_tournament_index.309a50463d343ed3.chunk.js"
+    ],
+    "@_routes_players_index": [
+      "@_routes_players_index.5791def19215e97f.chunk.css",
+      "@_routes_players_index.25426d27cc95a89b.chunk.js"
+    ],
+    "@_routes_policy_index": [
+      "@_routes_policy_index.988521a0f70ce2bb.chunk.css",
+      "@_routes_policy_index.dbb684194515568f.chunk.js"
+    ],
+    "@_routes_room_[roomId]_index": [
+      "@_routes_room_[roomId]_index.b9e8d41785df558e.chunk.css",
+      "@_routes_room_[roomId]_index.d609953a77d5c3fc.chunk.js"
+    ],
+    "@_routes_settings_index": [
+      "@_routes_settings_index.74679b5592d1c30e.chunk.css",
+      "@_routes_settings_index.0d88ed29153c882e.chunk.js"
+    ],
+    "@_routes_test_index": [
+      "@_routes_test_index.a5f1094dbbd50b59.chunk.css",
+      "@_routes_test_index.22af16d8a7b2bab9.chunk.js"
+    ],
+    "@_routes_@_[nickname]_index__layout": [
+      "@_routes_@_[nickname]_index__layout.6b240565871428df.chunk.css",
+      "@_routes_@_[nickname]_index__layout.3d8e07f5af335704.chunk.js"
+    ],
+    "@_routes_about_index__layout": [
+      "@_routes_about_index__layout.6b240565871428df.chunk.css",
+      "@_routes_about_index__layout.13d1715cb882e26f.chunk.js"
+    ],
+    "@_routes_board_builder_index__layout": [
+      "@_routes_board_builder_index__layout.6b240565871428df.chunk.css",
+      "@_routes_board_builder_index__layout.b87e2bee8de40538.chunk.js"
+    ],
+    "@_routes_chat_[withPlayerId]_index__layout": [
+      "@_routes_chat_[withPlayerId]_index__layout.6b240565871428df.chunk.css",
+      "@_routes_chat_[withPlayerId]_index__layout.2c27e1eb2031092b.chunk.js"
+    ],
+    "@_routes_game_[gameId]_index__layout": [
+      "@_routes_game_[gameId]_index__layout.6b240565871428df.chunk.css",
+      "@_routes_game_[gameId]_index__layout.32934fc72d948f68.chunk.js"
+    ],
+    "@_routes_index__layout": [
+      "@_routes_index__layout.6b240565871428df.chunk.css",
+      "@_routes_index__layout.880e3400e8124dd7.chunk.js"
+    ],
+    "@_routes_news_index__layout": [
+      "@_routes_news_index__layout.6b240565871428df.chunk.css",
+      "@_routes_news_index__layout.34937908972a4648.chunk.js"
+    ],
+    "@_routes_offline_tournament_index__layout": [
+      "@_routes_offline_tournament_index__layout.6b240565871428df.chunk.css",
+      "@_routes_offline_tournament_index__layout.3244cda536461205.chunk.js"
+    ],
+    "@_routes_players_index__layout": [
+      "@_routes_players_index__layout.6b240565871428df.chunk.css",
+      "@_routes_players_index__layout.5db13f1d0db99552.chunk.js"
+    ],
+    "@_routes_policy_index__layout": [
+      "@_routes_policy_index__layout.6b240565871428df.chunk.css",
+      "@_routes_policy_index__layout.d1cf57d380f7c8d3.chunk.js"
+    ],
+    "@_routes_room_[roomId]_index__layout": [
+      "@_routes_room_[roomId]_index__layout.6b240565871428df.chunk.css",
+      "@_routes_room_[roomId]_index__layout.39fca3af4426475d.chunk.js"
+    ],
+    "@_routes_settings_index__layout": [
+      "@_routes_settings_index__layout.6b240565871428df.chunk.css",
+      "@_routes_settings_index__layout.63e48acf2882bd8d.chunk.js"
+    ],
+    "@_routes_test_index__layout": [
+      "@_routes_test_index__layout.6b240565871428df.chunk.css",
+      "@_routes_test_index__layout.4a9e6ffc5eb3d7d9.chunk.js"
+    ],
+    "@_routes_index__wildcard": [
+      "@_routes_index__wildcard.db2f3702cae2a2a3.chunk.css",
+      "@_routes_index__wildcard.30d7dea5f86f5374.chunk.js"
+    ],
+    "react": [
+      "react.0d1c9f0c86898d3c.js"
+    ],
+    "c116a524aa2f7b47": [
+      "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+    ],
+    "a577eb027a989d59": [
+      "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+    ],
+    "7ea6e3e819270fe3": [
+      "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+    ],
+    "540e63012b27bb34": [
+      "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+    ],
+    "59ff8ed5261aaec3": [
+      "59ff8ed5261aaec3.004ba5f55ddbe3fb.chunk.js"
+    ],
+    "21782a793eed283f": [
+      "21782a793eed283f.5a56f52b3f606df3.chunk.js"
+    ]
+  },
+  "namedChunkGroups": {
+    "platform": {
+      "name": "platform",
+      "chunks": [
+        "react",
+        "platform"
+      ],
+      "assets": [
+        {
+          "name": "react.0d1c9f0c86898d3c.js"
+        },
+        {
+          "name": "platform.d04a1dc5ca3229c4.css"
+        },
+        {
+          "name": "platform.fdcef6bad99026c5.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 312,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_@_[nickname]_index": {
+      "name": "@_routes_@_[nickname]_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "540e63012b27bb34",
+        "59ff8ed5261aaec3",
+        "21782a793eed283f",
+        "@_routes_@_[nickname]_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "59ff8ed5261aaec3.004ba5f55ddbe3fb.chunk.js"
+        },
+        {
+          "name": "21782a793eed283f.5a56f52b3f606df3.chunk.js"
+        },
+        {
+          "name": "@_routes_@_[nickname]_index.1eb99d131e85d02e.chunk.css"
+        },
+        {
+          "name": "@_routes_@_[nickname]_index.552435177fd88622.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 51,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_about_index": {
+      "name": "@_routes_about_index",
+      "chunks": [
+        "@_routes_about_index"
+      ],
+      "assets": [
+        {
+          "name": "@_routes_about_index.5791def19215e97f.chunk.css"
+        },
+        {
+          "name": "@_routes_about_index.a8a389ebce79716b.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 3,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_authorization_[formName]_index": {
+      "name": "@_routes_authorization_[formName]_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "@_routes_authorization_[formName]_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "@_routes_authorization_[formName]_index.6fb9ef4646379ef9.chunk.css"
+        },
+        {
+          "name": "@_routes_authorization_[formName]_index.0fcc47abc1b8c908.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_board_builder_index": {
+      "name": "@_routes_board_builder_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "540e63012b27bb34",
+        "@_routes_board_builder_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "@_routes_board_builder_index.9ab8541a7d915ac8.chunk.css"
+        },
+        {
+          "name": "@_routes_board_builder_index.36b2da37cd64b7c8.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 48,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_chat_[withPlayerId]_index": {
+      "name": "@_routes_chat_[withPlayerId]_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "540e63012b27bb34",
+        "59ff8ed5261aaec3",
+        "@_routes_chat_[withPlayerId]_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "59ff8ed5261aaec3.004ba5f55ddbe3fb.chunk.js"
+        },
+        {
+          "name": "@_routes_chat_[withPlayerId]_index.7976cb384cd417ca.chunk.css"
+        },
+        {
+          "name": "@_routes_chat_[withPlayerId]_index.8c2396baf554cc24.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 49,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_game_[gameId]_index": {
+      "name": "@_routes_game_[gameId]_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "540e63012b27bb34",
+        "59ff8ed5261aaec3",
+        "21782a793eed283f",
+        "@_routes_game_[gameId]_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "59ff8ed5261aaec3.004ba5f55ddbe3fb.chunk.js"
+        },
+        {
+          "name": "21782a793eed283f.5a56f52b3f606df3.chunk.js"
+        },
+        {
+          "name": "@_routes_game_[gameId]_index.5b6c0658972141c0.chunk.css"
+        },
+        {
+          "name": "@_routes_game_[gameId]_index.6b631b0fad5e8065.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_index": {
+      "name": "@_routes_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "59ff8ed5261aaec3",
+        "@_routes_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "59ff8ed5261aaec3.004ba5f55ddbe3fb.chunk.js"
+        },
+        {
+          "name": "@_routes_index.496eb29f0cf93639.chunk.css"
+        },
+        {
+          "name": "@_routes_index.c7caf8b5016a6fe4.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_news_index": {
+      "name": "@_routes_news_index",
+      "chunks": [
+        "@_routes_news_index"
+      ],
+      "assets": [
+        {
+          "name": "@_routes_news_index.5791def19215e97f.chunk.css"
+        },
+        {
+          "name": "@_routes_news_index.10488f5680e938d5.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 3,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_offline_tournament_index": {
+      "name": "@_routes_offline_tournament_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "@_routes_offline_tournament_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "@_routes_offline_tournament_index.f64441fc9daf2d05.chunk.css"
+        },
+        {
+          "name": "@_routes_offline_tournament_index.309a50463d343ed3.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 46,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_players_index": {
+      "name": "@_routes_players_index",
+      "chunks": [
+        "@_routes_players_index"
+      ],
+      "assets": [
+        {
+          "name": "@_routes_players_index.5791def19215e97f.chunk.css"
+        },
+        {
+          "name": "@_routes_players_index.25426d27cc95a89b.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 3,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_policy_index": {
+      "name": "@_routes_policy_index",
+      "chunks": [
+        "@_routes_policy_index"
+      ],
+      "assets": [
+        {
+          "name": "@_routes_policy_index.988521a0f70ce2bb.chunk.css"
+        },
+        {
+          "name": "@_routes_policy_index.dbb684194515568f.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 2,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_room_[roomId]_index": {
+      "name": "@_routes_room_[roomId]_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "540e63012b27bb34",
+        "59ff8ed5261aaec3",
+        "@_routes_room_[roomId]_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "59ff8ed5261aaec3.004ba5f55ddbe3fb.chunk.js"
+        },
+        {
+          "name": "@_routes_room_[roomId]_index.b9e8d41785df558e.chunk.css"
+        },
+        {
+          "name": "@_routes_room_[roomId]_index.d609953a77d5c3fc.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 49,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_settings_index": {
+      "name": "@_routes_settings_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "@_routes_settings_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "@_routes_settings_index.74679b5592d1c30e.chunk.css"
+        },
+        {
+          "name": "@_routes_settings_index.0d88ed29153c882e.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 47,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_test_index": {
+      "name": "@_routes_test_index",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "540e63012b27bb34",
+        "@_routes_test_index"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "@_routes_test_index.a5f1094dbbd50b59.chunk.css"
+        },
+        {
+          "name": "@_routes_test_index.22af16d8a7b2bab9.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 48,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_@_[nickname]_index__layout": {
+      "name": "@_routes_@_[nickname]_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_@_[nickname]_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_@_[nickname]_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_@_[nickname]_index__layout.3d8e07f5af335704.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_about_index__layout": {
+      "name": "@_routes_about_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_about_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_about_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_about_index__layout.13d1715cb882e26f.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_board_builder_index__layout": {
+      "name": "@_routes_board_builder_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_board_builder_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_board_builder_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_board_builder_index__layout.b87e2bee8de40538.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_chat_[withPlayerId]_index__layout": {
+      "name": "@_routes_chat_[withPlayerId]_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_chat_[withPlayerId]_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_chat_[withPlayerId]_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_chat_[withPlayerId]_index__layout.2c27e1eb2031092b.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_game_[gameId]_index__layout": {
+      "name": "@_routes_game_[gameId]_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_game_[gameId]_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_game_[gameId]_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_game_[gameId]_index__layout.32934fc72d948f68.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_index__layout": {
+      "name": "@_routes_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_index__layout.880e3400e8124dd7.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_news_index__layout": {
+      "name": "@_routes_news_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_news_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_news_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_news_index__layout.34937908972a4648.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_offline_tournament_index__layout": {
+      "name": "@_routes_offline_tournament_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_offline_tournament_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_offline_tournament_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_offline_tournament_index__layout.3244cda536461205.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_players_index__layout": {
+      "name": "@_routes_players_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_players_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_players_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_players_index__layout.5db13f1d0db99552.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_policy_index__layout": {
+      "name": "@_routes_policy_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_policy_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_policy_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_policy_index__layout.d1cf57d380f7c8d3.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_room_[roomId]_index__layout": {
+      "name": "@_routes_room_[roomId]_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_room_[roomId]_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_room_[roomId]_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_room_[roomId]_index__layout.39fca3af4426475d.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_settings_index__layout": {
+      "name": "@_routes_settings_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_settings_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_settings_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_settings_index__layout.63e48acf2882bd8d.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_test_index__layout": {
+      "name": "@_routes_test_index__layout",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "@_routes_test_index__layout"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "@_routes_test_index__layout.6b240565871428df.chunk.css"
+        },
+        {
+          "name": "@_routes_test_index__layout.4a9e6ffc5eb3d7d9.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 50,
+      "auxiliaryAssetsSize": null
+    },
+    "@_routes_index__wildcard": {
+      "name": "@_routes_index__wildcard",
+      "chunks": [
+        "c116a524aa2f7b47",
+        "a577eb027a989d59",
+        "7ea6e3e819270fe3",
+        "540e63012b27bb34",
+        "@_routes_index__wildcard"
+      ],
+      "assets": [
+        {
+          "name": "c116a524aa2f7b47.b258c22946f4cf1a.chunk.js"
+        },
+        {
+          "name": "a577eb027a989d59.77f0c1b1765714ab.chunk.css"
+        },
+        {
+          "name": "7ea6e3e819270fe3.e691a72cf2975652.chunk.js"
+        },
+        {
+          "name": "540e63012b27bb34.6bc4fea90e2149fd.chunk.js"
+        },
+        {
+          "name": "@_routes_index__wildcard.db2f3702cae2a2a3.chunk.css"
+        },
+        {
+          "name": "@_routes_index__wildcard.30d7dea5f86f5374.chunk.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 51,
+      "auxiliaryAssetsSize": null
+    }
+  },
+  "entrypoints": {
+    "platform": {
+      "name": "platform",
+      "chunks": [
+        "react",
+        "platform"
+      ],
+      "assets": [
+        {
+          "name": "react.0d1c9f0c86898d3c.js"
+        },
+        {
+          "name": "platform.d04a1dc5ca3229c4.css"
+        },
+        {
+          "name": "platform.fdcef6bad99026c5.js"
+        }
+      ],
+      "filteredAssets": 0,
+      "assetsSize": null,
+      "filteredAuxiliaryAssets": 312,
+      "auxiliaryAssetsSize": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+.playerInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.large p {
+  font-size: 16px !important;
+  line-height: 24px !important;
+}
+
+p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.playerName {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  margin-bottom: 2px !important;
+  color: var(--color-grey-800);
+}
+
+.playerRating {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--color-grey-500);
+}
+
+.avatarWrap {
+  position: relative;
+}
+
+.avatarCountryFlag {
+  position: absolute;
+  height: 9px !important;
+  width: 12px !important;
+  bottom: 3px;
+  right: 0px;
+  background-size: cover;
+}

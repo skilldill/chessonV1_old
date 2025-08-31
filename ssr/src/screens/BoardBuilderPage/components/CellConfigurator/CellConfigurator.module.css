@@ -1,0 +1,66 @@
+.cellConfigurator {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+.configuratorBlock {
+  margin-bottom: 16px;
+  padding: 0 12px;
+}
+
+.figuresButtons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.figuresButtonsCenter {
+  justify-content: center;
+}
+
+.figureButton {
+  width: 40px;
+  height: 40px;
+  padding: 2px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.figureButtonContent {
+  width: 36px;
+  height: 36px;
+  background-size: 36px !important;
+}
+
+.selected {
+  background-color: var(--color-blue-300);
+}
+
+.content {
+  height: 100%;
+  max-width: 700px;
+  padding-top: 0;
+  margin: auto;
+  padding: 16px 12px;
+}
+
+.info {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--color-grey-400);
+  text-align: center;
+  padding: 0 12px !important;
+}
+
+.beatedCell {
+  text-align: center;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+  color: var(--color-grey-800);
+  margin: 0;
+  margin-bottom: 20px !important;
+}

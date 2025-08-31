@@ -1,0 +1,30 @@
+.policies {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h4 {
+    font-size: 24px;
+}
+
+h1,
+h2,
+h4 {
+    margin: 10px 0 5px 0;
+}
+
+p {
+    margin: 3px;
+}
+
+a {
+    text-decoration: none;
+}

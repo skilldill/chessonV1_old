@@ -1,0 +1,11 @@
+.waitPage {
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    max-width: 400px;
+    margin: auto;
+}

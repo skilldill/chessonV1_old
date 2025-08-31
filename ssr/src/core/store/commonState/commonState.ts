@@ -1,0 +1,1 @@
+export const COMMON_STATE_NAME = 'COMMON_STATE';

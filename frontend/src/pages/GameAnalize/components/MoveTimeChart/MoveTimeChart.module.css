@@ -1,0 +1,12 @@
+.moveTimeChart {
+    height: 200px;
+    width: 100%;
+}
+
+.tooltipPanel {
+    padding: 8px;
+    background-color: #fff;
+    border: none !important;
+    outline: none !important;
+    border: none !important;
+}

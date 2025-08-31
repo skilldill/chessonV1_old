@@ -1,0 +1,50 @@
+.modalBackdrop {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(0px);
+    z-index: 900;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    opacity: 0;
+    transition: all 0.9s;
+}
+
+.modalBackdropShow {
+    backdrop-filter: blur(4px);
+    opacity: 1;
+}
+
+.modal {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.161);
+    min-width: 600px;
+    transform: translateY(-400px);
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.modalShow {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+.modalHeader {
+    padding: 20px;
+}
+
+.modalBody {
+    padding: 20px;
+}
+
+@media screen and (max-width: 1100px) {
+    .modal {
+        width: 90% !important;
+        min-width: 100px;
+        transform: translateY(-0px);
+    }
+}

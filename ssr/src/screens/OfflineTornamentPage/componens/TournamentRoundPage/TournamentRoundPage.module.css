@@ -1,0 +1,49 @@
+.pairsRow {
+  display: flex;
+}
+
+.pairsTable {
+  margin-bottom: 30px;
+}
+
+.tournamentPair {
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 174px 24px 174px;
+  gap: 16px;
+}
+
+.playerBlock {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.playerName {
+  font-weight: 600;
+  font-size: 16px !important;
+  line-height: 24px !important;
+  color: var(--color-grey-800);
+}
+
+.playerNameBlock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.drawButton {
+  cursor: pointer;
+}
+
+.nextRoundButton {
+  margin-bottom: 14px;
+}
+
+.figure {
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}

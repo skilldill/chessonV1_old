@@ -1,0 +1,1 @@
+docker-compose -f ssr-dokcer-compose.yml up -d

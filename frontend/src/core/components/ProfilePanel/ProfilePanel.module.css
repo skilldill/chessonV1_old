@@ -1,0 +1,66 @@
+.profilePanel {
+    width: 344px;
+    background: #fff;
+    box-shadow: var(--shadow-3);
+    box-sizing: border-box;
+    border-radius: 28px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avatarWrap {
+    box-shadow: var(--shadow-3);
+    padding: 6px;
+    border-radius: 100px;
+    margin-bottom: 8px;
+}
+
+.profileName {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 30px;
+    color: var(--color-grey-800);
+    margin-bottom: 12px !important;
+}
+
+.profilePlace {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.profilePlace p {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-grey-500);
+}
+
+.profileMenu {
+    margin: 0;
+    padding: 8px;
+    background: var(--color-grey-50);
+    border-radius: 16px;
+    width: 100%;
+}
+
+.profileMenuItem {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 16px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    border-radius: 8px;
+    list-style-type: none;
+    color: var(--color-grey-800);
+    cursor: pointer;
+}
+
+.profileMenuItem:hover {
+    background-color: var(--color-grey-100);
+}

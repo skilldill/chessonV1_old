@@ -1,0 +1,95 @@
+.playerPage {
+    max-width: 1920px;
+    padding: 0px 24px;
+    margin: auto;
+}
+
+.playerCard {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 322px;
+    transform: translateY(-94px);
+    margin-bottom: -92px;
+}
+
+.playerCardName {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 30px;
+    margin: 0;
+    color: var(--color-grey-800);
+    margin-bottom: 4px !important;
+}
+
+.country {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.country > p {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-grey-500);
+}
+
+.avatarWrap {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.avatarCountryFlag {
+    position: absolute;
+    height: 17px !important;
+    width: 24px !important;
+    right: 0px;
+    bottom: 6px;
+    background-size: cover;
+}
+
+.friendsBlock {
+    padding: 16px;
+    grid-area: friends;
+}
+
+.ratingsBlock {
+    padding: 16px;
+    grid-area: ratings;
+}
+
+.gamesBlock {
+    padding: 16px;
+    grid-area: games;
+}
+
+.groupsBlock {
+    padding: 16px;
+    grid-area: groups;
+}
+
+.infoContent {
+    margin-top: 12px;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 440px 1fr 1fr;
+    grid-template-rows: 440px 440px;
+    grid-template-areas:
+        'friends ratings ratings'
+        'friends games groups';
+}
+
+.approveItemControsl {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media screen and (max-width: 1650px) {
+    .infoContent {
+        grid-template-columns: 370px 1fr 1fr;
+        grid-template-rows: 370px 370px;
+    }
+}

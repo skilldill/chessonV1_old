@@ -1,0 +1,36 @@
+.Login {
+    /* Твой стиль - твоя жизнь! */
+}
+
+.title {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 36px;
+    text-align: center;
+    color: var(--color-grey-800);
+    margin: 0;
+    margin-bottom: 12px;
+}
+
+.link {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color-blue-700);
+    text-decoration: none;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.registrationText {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color-grey-800);
+    text-align: center;
+}
+
+.modalInfoControls {
+    display: flex;
+    justify-content: center;
+}

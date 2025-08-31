@@ -1,0 +1,22 @@
+.beatedFiguresIndicator {
+    display: flex;
+    background-color: var(--color-grey-100);
+    padding: 12px 16px;
+    gap: 4px;
+    box-shadow: var(--inner-shadow-1);
+    border-radius: 32px;
+    min-width: 241px;
+    overflow-x: auto;
+    box-sizing: border-box;
+    height: 56px;
+    align-items: center;
+    flex: 1;
+}
+
+.figureBlock {
+    min-width: 24px;
+    height: 24px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain !important;
+}

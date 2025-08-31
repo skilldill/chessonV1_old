@@ -1,0 +1,13 @@
+.gameItemSkeleton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.avatarsSkeleton {
+    display: flex;
+}
+
+.translatedAvatar {
+    transform: translateX(8px);
+}

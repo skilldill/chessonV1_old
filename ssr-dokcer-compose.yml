@@ -1,0 +1,55 @@
+version: '3.8'
+services:
+  api:
+    build: ./backend
+    container_name: chesson_api
+    volumes:
+      - ./backend:/app
+      - ./app/node_modules:/app/node_modules
+    networks:
+      - chessonnet
+
+  client:
+    build: ./ssr
+    container_name: client
+    volumes:
+      - ./ssr:/app
+      - ./app/node_modules:/app/node_modules
+    environment:
+      API: 'http://chesson_api:4000'
+      ASSETS_PREFIX: 'https://9c1ff6472da1.hosting.myjino.ru/static/client/'
+    stdin_open: true
+    tty: true
+    networks:
+      - chessonnet
+
+  proxy:
+    image: nginx:latest
+    ports:
+      - 80:80
+      - 443:443
+    restart: always
+    volumes:
+      - ./proxy_conf/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs/ssl/:/etc/nginx/ssl/:ro
+      - ./ssr/public/:/etc/nginx/var/www/html/:ro
+    depends_on:
+      - api
+      - client
+    networks:
+      - chessonnet
+
+  mongodb:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: chessondb
+      MONGODB_DATABASE: chesson
+    volumes:
+      - ./chessondb:/data/db
+    networks:
+      - chessonnet
+
+networks:
+  chessonnet:

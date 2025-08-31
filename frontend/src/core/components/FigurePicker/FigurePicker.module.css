@@ -1,0 +1,10 @@
+.figurePicker {
+    display: flex;
+    justify-content: center;
+}
+
+.figurePickerItem {
+    background-position: center;
+    background-size: cover;
+    cursor: pointer;
+}

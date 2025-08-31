@@ -1,0 +1,26 @@
+.playerPageControls {
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50px 50px;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+.controlsRow {
+    display: flex;
+    align-items: center;
+}
+
+.playerControlsRow {
+    display: grid;
+    grid-template-columns: 1fr 50px;
+    gap: 8px;
+    width: 100%;
+}
+
+.currentPlayerControlsRow {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-top: 8px;
+}

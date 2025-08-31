@@ -1,0 +1,122 @@
+.chessBoard {
+  position: relative;
+  user-select: none;
+  border-radius: var(--border-radius-1);
+  overflow: hidden;
+  box-shadow: var(--shadow-2);
+  border-radius: 24px;
+}
+
+.chessBoardRow {
+  display: flex;
+}
+
+.chessBoardCell {
+  position: relative;
+}
+
+.cellWhite {
+  background: var(--color-grey-200) !important;
+  box-shadow: var(--inner-shadow-1);
+}
+
+.cellBlack {
+  /* TODO посмотреть функцию для счета цветов клеток */
+  /* background: var(--color-grey-200) !important;
+    box-shadow: inset 0px 0px 10px rgba(157, 158, 175, 0.2); */
+  background: var(--color-grey-10) !important;
+}
+
+.cellSelected {
+  background-color: var(--color-cyan-200) !important;
+  border: 3px solid var(--color-cyan-500);
+  box-sizing: border-box;
+}
+
+.chessBoardCellMoved {
+  background-color: var(--color-cyan-300) !important;
+  box-shadow: inset 0px 0px 11px rgba(63, 175, 238, 0.8);
+}
+
+.chessBoardCellChecked {
+  background: #f6bdbd !important;
+  box-shadow: inset 0px 0px 11px rgba(233, 91, 92, 0.8);
+}
+
+.chessBoardCellMarked {
+  background: #f6bdbd !important;
+  box-shadow: inset 0px 0px 11px rgba(233, 91, 92, 0.8);
+}
+
+.nextMoveIndicator {
+  z-index: 1;
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+  background-color: var(--color-cyan-700);
+  opacity: 0.8;
+  display: none;
+}
+
+.nextMoveIndicatorShow {
+  display: block;
+}
+
+.arrowsLayer {
+  z-index: 90;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.chessBoardControlLayer {
+  z-index: 100;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.chessBoardFingure {
+  background-position: center;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.chessBoardFigurePicker {
+  z-index: 101;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 1100px) {
+  .chessBoard {
+    /* width: 100% !important;
+        height: 100% !important; */
+    display: grid;
+    grid-template-rows: repeat(8, 1fr);
+    border-radius: 0px;
+  }
+
+  .chessBoardRow {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+  }
+  .chessBoardFingure {
+    background-size: calc(100% - 10px);
+  }
+}
